@@ -1,3 +1,4 @@
 # StudentApnaBharatpur
 This is my first Repository
-Author-Himanshu Mudgal
+<br>
+</i>Author-Himanshu Mudgal</i>
